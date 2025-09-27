@@ -15,6 +15,14 @@ async function main(){
     const data = await collection.find({}).toArray();
     console.log(data)
 
+    const input = {
+        Name : "Abi",
+        Age : "15"
+    }
+
+    const insertResult = await collection.insertMany([input])
+    console.log(insertResult)
+
     return 'done'
 }
 
